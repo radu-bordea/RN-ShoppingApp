@@ -58,4 +58,7 @@ Join our community of developers creating universal apps.
 
 ### MORE
 
-- 
+# nativewind
+- npm install nativewind@4.2.7 react-native-reanimated react-native-safe-area-context
+npm install --save-dev tailwindcss@^3.4.17 prettier-plugin-tailwindcss@^0.5.11 babel-preset-expo
+

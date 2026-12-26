@@ -5,7 +5,7 @@ import {Image} from "expo-image"
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text className="text-red-500 text-4xl">Edit src/app/index.tsx to edit this screen.</Text>
       <Link href={"/about"}>About screen link</Link>
       <Image
       // source={require("../../assets/images/icon.png")}
