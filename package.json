@@ -12,6 +12,7 @@
     "expo-image": "~59.0.5",
     "expo-linking": "~59.0.1",
     "expo-router": "~59.0.7",
+    "expo-secure-store": "~59.0.1",
     "expo-splash-screen": "~59.0.5",
     "expo-status-bar": "~59.0.0",
     "expo-symbols": "~59.0.1",
