@@ -24,6 +24,7 @@ export default function HomeLayout() {
           ),
         }}
       />
+      
       <Tabs.Screen
         name="profile"
         options={{
