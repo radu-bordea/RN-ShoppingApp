@@ -64,3 +64,12 @@ npm install --save-dev tailwindcss@^3.4.17 prettier-plugin-tailwindcss@^0.5.11 b
 
 # CLERK
 - npx expo install @clerk/expo expo-secure-store
+
+# Expo 58
+- npm install expo@^58.1.5 babel-preset-expo@^58.0.0 --legacy-peer-deps
+npx expo install --fix -- --legacy-peer-deps
+
+- rm -rf node_modules package-lock.json
+npm install
+
+#
